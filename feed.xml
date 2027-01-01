@@ -11,6 +11,15 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Day 43: Zen in a Beggar's Life</title>
+      <description>Tosui quits the lecture business for life under a Kyoto bridge — enough is a practice, not a pile, on the first morning of the new year.</description>
+      <pubDate>Fri, 01 Jan 2027 15:43:05 +0000</pubDate>
+      <enclosure url="https://kmaynard.github.io/mornings-with-kevin/episodes/day-43-zen-in-a-beggars-life-2027-01-01.mp3" length="2450660" type="audio/mpeg"/>
+      <guid isPermaLink="false">mornings-with-kevin-day-43-zen-in-a-beggars-life-2027-01-01</guid>
+      <itunes:duration>2:31</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Day 42: The Dead Man's Answer</title>
       <description>Mamiya plays dead to solve the sound of one hand, and his honest admission is closer than the performance.</description>
       <pubDate>Thu, 31 Dec 2026 15:42:51 +0000</pubDate>
